@@ -5,11 +5,22 @@
 │   .gitignore
 │   .mcp.json
 │   FOLDER   STRUCTURE    .txt
+│   INSTALL.txt
+│   MANUAL.md
 │   package-lock.json
 │   package.json
+│   README.txt
+│   white-rose-backup-2027-01-01.dump
 │
 ├───.vscode
 │       settings.json
+│
+├───assets
+│   ├───fonts
+│   ├───icons
+│   └───images
+│           white-rose-logo-dark.png
+│           white-rose-logo-light.png
 │
 ├───backend
 │   │   app.js
@@ -19,11 +30,20 @@
 │   │       supabase.js
 │   │
 │   ├───controllers
+│   │       academicYears.controller.js
+│   │       adminDashboard.controller.js
 │   │       attendance.controller.js
 │   │       auth.controller.js
 │   │       classes.controller.js
+│   │       classSubjects.controller.js
+│   │       examinations.controller.js
+│   │       examinationSubjects.controller.js
+│   │       examResults.controller.js
 │   │       fees.controller.js
+│   │       studentDashboard.controller.js
 │   │       students.controller.js
+│   │       subjects.controller.js
+│   │       teacherDashboard.controller.js
 │   │       teachers.controller.js
 │   │
 │   ├───middleware
@@ -31,11 +51,20 @@
 │   │       error.middleware.js
 │   │
 │   ├───routes
+│   │       academicYears.routes.js
+│   │       adminDashboard.routes.js
 │   │       attendance.routes.js
 │   │       auth.routes.js
 │   │       classes.routes.js
+│   │       classSubjects.routes.js
+│   │       examinations.routes.js
+│   │       examinationSubjects.routes.js
+│   │       examResults.routes.js
 │   │       fees.routes.js
+│   │       studentDashboard.routes.js
 │   │       students.routes.js
+│   │       subjects.routes.js
+│   │       teacherDashboard.routes.js
 │   │       teachers.routes.js
 │   │
 │   ├───services
@@ -45,6 +74,7 @@
 │           helpers.js
 │
 ├───database
+│       fee-safety.sql
 │       functions.sql
 │       policies.sql
 │       schema.sql
@@ -63,12 +93,31 @@
 │   │   ├───fonts
 │   │   ├───icons
 │   │   └───images
+│   │           white-rose-logo-dark.png
+│   │           white-rose-logo-light.png
+│   │
 │   ├───css
 │   │       style.css
 │   │
 │   └───js
 │           app.js
-│           supabase.js
+│
+├───frontend-backup-v4
+│   │   index.html
+│   │
+│   ├───assets
+│   │   ├───fonts
+│   │   ├───icons
+│   │   └───images
+│   │           white-rose-logo-dark.png
+│   │           white-rose-logo-light.png
+│   │
+│   ├───css
+│   │       style.css
+│   │
+│   └───js
+│           app.js
+│           old_app.js
 │
 └───node_modules
     │   .package-lock.json
@@ -2119,5 +2168,4 @@
             package.json
             README.md
             wrappy.js
-
 
