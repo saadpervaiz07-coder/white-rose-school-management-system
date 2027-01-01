@@ -1,0 +1,26 @@
+﻿# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database backups
+*.dump
+*.backup
+*.bak
+
+# Previous frontend versions
+frontend-backup-v4/
+
+# Local configuration
+.mcp.json
+
+# Logs
+npm-debug.log*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

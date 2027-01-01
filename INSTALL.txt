@@ -1,0 +1,26 @@
+WHITE ROSE SCHOOL MANAGEMENT SYSTEM — FRONTEND UPDATE
+
+This archive contains only the updated frontend/ directory.
+The backend, database files, environment files, and API configuration are not included or changed.
+
+INSTALLATION (Windows)
+1. Stop the frontend local server.
+2. Open your project root:
+   WHITE-ROSE-SCHOOL-MANAGEMENT-SYSTEM
+3. Rename your existing frontend folder to frontend-backup.
+4. Extract the frontend folder from this archive into the project root.
+5. Start the frontend again:
+   py -m http.server 5500
+6. Open:
+   http://localhost:5500/frontend/
+
+The update:
+- Resets native browser button styling on sidebar navigation controls, removing the white rectangular inactive nav panels.
+- Applies consistent inactive, hover, focus, and active navigation states to Admin, Teacher, and Student sidebars.
+- Uses the two supplied White Rose crest PNGs in dark/light contexts.
+- Adds small-screen sidebar sizing refinements.
+
+Validation performed:
+- JavaScript syntax check with node --check.
+- Confirmed both logo files are included and referenced by the frontend.
+- No backend files were modified.
