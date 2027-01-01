@@ -1,6 +1,9 @@
 (() => {
   "use strict";
-  const API_BASE = "http://localhost:5000/api";
+  // const API_BASE = "http://localhost:5000/api";
+  const API_BASE = ["localhost", "127.0.0.1"].includes(location.hostname)
+    ? "http://localhost:5000/api"
+    : "/api";
   const TOKEN_KEY = "whiteRoseAccessToken";
   const USER_KEY = "whiteRoseUser";
   const THEME_KEY = "whiteRoseTheme";
